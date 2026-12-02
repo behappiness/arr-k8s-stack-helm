@@ -45,7 +45,9 @@ env:
 jobs:
   lint:
     name: Lint and validate
-    runs-on: ubuntu-latest
+    # The owner's runners (homelab k8s/arc-runners); a pull request from someone else's fork stays on
+    # GitHub's, since the homelab runner is privileged on the owner's node. install needs kind: GitHub's.
+    runs-on: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.repository && 'ubuntu-latest' || 'homelab' }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -127,7 +129,7 @@ jobs:
 
   umbrella:
     name: Umbrella renders and guards
-    runs-on: ubuntu-latest
+    runs-on: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.repository && 'ubuntu-latest' || 'homelab' }}
     steps:
       - uses: actions/checkout@v7
 

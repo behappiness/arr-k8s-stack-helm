@@ -28,7 +28,7 @@ permissions:
 
 jobs:
   release:
-    runs-on: ubuntu-latest
+    runs-on: homelab # the owner's runners (homelab k8s/arc-runners); push and dispatch only
     permissions:
       contents: write
       packages: write
