@@ -2,9 +2,9 @@ apiVersion: v2
 name: jellyfin
 description: Jellyfin — the free software media system, with hardware transcoding support
 type: application
-version: 0.1.3
+version: 0.1.4
 # renovate: datasource=docker depName=docker.io/jellyfin/jellyfin
-appVersion: "10.11.11"
+appVersion: "12.4"
 kubeVersion: ">=1.25.0-0"
 home: https://jellyfin.org
 icon: https://raw.githubusercontent.com/jellyfin/jellyfin-ux/master/branding/SVG/icon-transparent.svg
