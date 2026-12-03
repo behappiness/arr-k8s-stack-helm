@@ -140,6 +140,13 @@
       "allowedVersions": "/^v?\\d+(\\.\\d+){2,3}-ls\\d+$/"
     },
     {
+      "description": "LinuxServer restarted Sonarr's build counter on 2026-10-24 (4.0.20.3014-ls329 -> -ls1), so loose versioning reads the old ls3xx builds of that release as newer and would downgrade to them. Drop this rule once Sonarr ships a release after 4.0.20.3014.",
+      "matchPackageNames": [
+        "lscr.io/linuxserver/sonarr"
+      ],
+      "allowedVersions": "!/^4\\.0\\.20\\.3014-ls3\\d\\d$/"
+    },
+    {
       "description": "Plex tags are a four-part version plus a build hash.",
       "matchPackageNames": [
         "docker.io/plexinc/pms-docker"
