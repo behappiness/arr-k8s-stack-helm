@@ -7,7 +7,7 @@ image:
   # -- Image repository
   repository: lscr.io/linuxserver/prowlarr
   # -- Image tag. Pin this in production.
-  tag: "2.7.0.5723-ls166"
+  tag: "3.1.0.5799-ls171"
   # -- Image pull policy
   pullPolicy: IfNotPresent
   # -- Image digest. When set, takes precedence over `image.tag`.
