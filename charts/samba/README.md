@@ -1,6 +1,6 @@
 # samba
 
-![Version: 0.1.3](https://img.shields.io/badge/Version-0.1.3-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: smbd-only-a3.24.1-s4.23.8-r0](https://img.shields.io/badge/AppVersion-smbd--only--a3.24.1--s4.23.8--r0-informational?style=flat-square)
+![Version: 0.1.4](https://img.shields.io/badge/Version-0.1.4-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: smbd-only-a3.24.4-s4.23.8-r0](https://img.shields.io/badge/AppVersion-smbd--only--a3.24.4--s4.23.8--r0-informational?style=flat-square)
 
 SMB file server sharing the media volume, with per-user authentication
 
@@ -50,7 +50,7 @@ Kubernetes: `>=1.25.0-0`
 | image.digest | string | `""` | Image digest. When set, takes precedence over `image.tag`. |
 | image.pullPolicy | string | `"IfNotPresent"` | Image pull policy |
 | image.repository | string | `"ghcr.io/servercontainers/samba"` | Image repository |
-| image.tag | string | `"smbd-only-a3.24.1-s4.23.8-r0"` | Image tag. Pin this in production. |
+| image.tag | string | `"smbd-only-a3.24.4-s4.23.8-r0"` | Image tag. Pin this in production. |
 | imagePullSecrets | list | `[]` | Image pull secrets |
 | livenessProbe | object | `{"enabled":true,"failureThreshold":3,"initialDelaySeconds":10,"periodSeconds":20,"tcpSocket":{"port":"smb"},"timeoutSeconds":5}` | Liveness probe. Samba answers a TCP connect on 445 once smbd is up. |
 | nameOverride | string | `""` | Override the chart name portion of resource names |
