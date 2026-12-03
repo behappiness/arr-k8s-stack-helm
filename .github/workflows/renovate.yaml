@@ -4,7 +4,8 @@ name: Renovate
 # both duplicates every PR.
 #
 # Needs secret RENOVATE_TOKEN: a fine-grained PAT with contents, pull-requests,
-# issues and workflows write. GITHUB_TOKEN will not do - PRs it opens do not
+# issues, workflows and commit statuses write. Without statuses, the first update held by
+# minimumReleaseAge 403s on its pending status and Renovate aborts the whole run. GITHUB_TOKEN will not do - PRs it opens do not
 # trigger CI, so automerge would wait forever.
 
 on:
