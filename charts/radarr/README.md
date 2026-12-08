@@ -1,6 +1,6 @@
 # radarr
 
-![Version: 0.1.11](https://img.shields.io/badge/Version-0.1.11-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 7.0.3.10918-ls329](https://img.shields.io/badge/AppVersion-7.0.3.10918--ls329-informational?style=flat-square)
+![Version: 0.1.12](https://img.shields.io/badge/Version-0.1.12-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 7.0.3.10918-ls330](https://img.shields.io/badge/AppVersion-7.0.3.10918--ls330-informational?style=flat-square)
 
 Movie collection manager for Usenet and BitTorrent users
 
@@ -54,7 +54,7 @@ Kubernetes: `>=1.25.0-0`
 | image.digest | string | `""` | Image digest. When set, takes precedence over `image.tag`. |
 | image.pullPolicy | string | `"IfNotPresent"` | Image pull policy |
 | image.repository | string | `"lscr.io/linuxserver/radarr"` | Image repository |
-| image.tag | string | `"7.0.3.10918-ls329"` | Image tag. Pin this in production. |
+| image.tag | string | `"7.0.3.10918-ls330"` | Image tag. Pin this in production. |
 | imagePullSecrets | list | `[]` | Image pull secrets |
 | ingress.annotations | object | `{}` | Ingress annotations |
 | ingress.className | string | `""` | IngressClass name |
