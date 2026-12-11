@@ -2,9 +2,9 @@ apiVersion: v2
 name: prowlarr
 description: Indexer manager and proxy for the *arr suite
 type: application
-version: 0.1.11
+version: 0.1.12
 # renovate: datasource=docker depName=lscr.io/linuxserver/prowlarr
-appVersion: "3.1.0.5799-ls171"
+appVersion: "3.1.0.5799-ls172"
 kubeVersion: ">=1.25.0-0"
 home: https://prowlarr.com
 icon: https://raw.githubusercontent.com/Prowlarr/Prowlarr/develop/Logo/256.png
