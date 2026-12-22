@@ -17,7 +17,7 @@ env:
   KUBECONFORM_VERSION: "0.8.0"
   # The Kubernetes version rendered manifests are validated against.
   # renovate: datasource=github-releases depName=kubernetes/kubernetes
-  K8S_VERSION: "1.37.4"
+  K8S_VERSION: "1.38.0"
   # Oldest supported release. Not renovated: raising it is a decision.
   K8S_VERSION_MIN: "1.25.0"
   # kind itself. Pinned, because the node image below cannot be allowed to run
@@ -38,9 +38,9 @@ env:
   KIND_NODE_VERSION: "1.37.0"
   # CRDs kind needs for the HTTPRoute and ServiceMonitor in ci/full-values.
   # renovate: datasource=github-releases depName=kubernetes-sigs/gateway-api
-  GATEWAY_API_VERSION: "1.7.0"
+  GATEWAY_API_VERSION: "1.7.1"
   # renovate: datasource=github-releases depName=prometheus-operator/prometheus-operator
-  PROMETHEUS_OPERATOR_VERSION: "0.95.2"
+  PROMETHEUS_OPERATOR_VERSION: "0.96.0"
 
 jobs:
   lint:
