@@ -76,7 +76,7 @@ vpn:
       # -- gluetun image repository
       repository: ghcr.io/qdm12/gluetun
       # -- gluetun image tag
-      tag: v3.41.3
+      tag: v3.41.4
       # -- gluetun image pull policy
       pullPolicy: IfNotPresent
     # -- Environment for gluetun. Never put credentials here; use `envFrom`.
