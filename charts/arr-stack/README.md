@@ -1,6 +1,6 @@
 # arr-stack
 
-![Version: 0.1.179](https://img.shields.io/badge/Version-0.1.179-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 0.1.0](https://img.shields.io/badge/AppVersion-0.1.0-informational?style=flat-square)
+![Version: 0.1.180](https://img.shields.io/badge/Version-0.1.180-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 0.1.0](https://img.shields.io/badge/AppVersion-0.1.0-informational?style=flat-square)
 
 Complete media automation stack — media server, *arrs, download client, requests and maintenance, wired together
 
