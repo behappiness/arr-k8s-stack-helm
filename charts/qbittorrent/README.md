@@ -1,6 +1,6 @@
 # qbittorrent
 
-![Version: 0.1.8](https://img.shields.io/badge/Version-0.1.8-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 5.3.1-1](https://img.shields.io/badge/AppVersion-5.3.1--1-informational?style=flat-square)
+![Version: 0.1.9](https://img.shields.io/badge/Version-0.1.9-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 5.3.2-1](https://img.shields.io/badge/AppVersion-5.3.2--1-informational?style=flat-square)
 
 BitTorrent client with a web UI, with optional VPN confinement and Prometheus metrics
 
@@ -52,7 +52,7 @@ Kubernetes: `>=1.25.0-0`
 | image.digest | string | `""` | Image digest. When set, takes precedence over `image.tag`. |
 | image.pullPolicy | string | `"IfNotPresent"` | Image pull policy |
 | image.repository | string | `"docker.io/qbittorrentofficial/qbittorrent-nox"` | Image repository. This is qBittorrent's own official image, published by the qBittorrent project itself. |
-| image.tag | string | `"5.3.1-1"` | Image tag. Pin this in production. |
+| image.tag | string | `"5.3.2-1"` | Image tag. Pin this in production. |
 | imagePullSecrets | list | `[]` | Image pull secrets |
 | ingress.annotations | object | `{}` | Ingress annotations |
 | ingress.className | string | `""` | IngressClass name |
@@ -130,7 +130,7 @@ Kubernetes: `>=1.25.0-0`
 | vpn.gluetun.envFrom | list | `[]` | envFrom sources for gluetun. This is where credentials belong. |
 | vpn.gluetun.image.pullPolicy | string | `"IfNotPresent"` | gluetun image pull policy |
 | vpn.gluetun.image.repository | string | `"ghcr.io/qdm12/gluetun"` | gluetun image repository |
-| vpn.gluetun.image.tag | string | `"v3.41.3"` | gluetun image tag |
+| vpn.gluetun.image.tag | string | `"v3.41.4"` | gluetun image tag |
 | vpn.gluetun.resources | object | `{"limits":{"memory":"256Mi"},"requests":{"cpu":"25m","memory":"64Mi"}}` | Resources for the gluetun container |
 | vpn.lanNetworks | list | `[]` | Networks kept reachable outside the tunnel |
 | vpn.mode | string | `"none"` | VPN mode: `none` or `gluetun` |
